@@ -12,7 +12,7 @@ auto bot
 ```
 als drittes
 ```bash
-ros2 launch nav2_bringup bringup_launch.py map:=/home/leon-wahl/Documents/fertige_version_von_rplidar_robo/robotik_master_volksbot/src/meine_karte2.yaml 
+ros2 launch nav2_bringup bringup_launch.py map:=src/volksbot_bringup/maps/meine_karte2.yaml 
 
 ```
 als viertes
