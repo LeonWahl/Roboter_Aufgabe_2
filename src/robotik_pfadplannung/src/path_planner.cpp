@@ -49,7 +49,7 @@ private:
         int flur_3=graph_.addNode("Flurteil3",0.012861302122473717, -17.810657501220703);
         int flur_4=graph_.addNode("Flurteil4", 0.4310295283794403, -11.746525764465332);
         int flur_5=graph_.addNode("Flurteil5", 0.42537298798561096, -9.49612045288086);
-        int flur_6=graph_.addNode("FLurteil6", -3.6491968631744385, -9.367218017578125);
+        int flur_6=graph_.addNode("Flurteil6", -3.6491968631744385, -9.367218017578125);
         int flur_7=graph_.addNode("Flurteil7", -3.8963027000427246, -0.04469136521220207);
         int flur_8=graph_.addNode("Flurteil8", -4.253158092498779, 8.59509563446045);
         int flur_9=graph_.addNode("Flurteil9", -2.9921622276306152, 8.477983474731445);
