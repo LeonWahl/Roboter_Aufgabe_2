@@ -1,3 +1,5 @@
+[Deutsch](README.md) | [English](README.en.md)
+
 ## Aktivierung des `voronoi_planner`
 
 ```bash

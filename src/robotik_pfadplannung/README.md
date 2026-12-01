@@ -1,3 +1,5 @@
+[Deutsch](README.md) | [English](README.en.md)
+
 # Robotik Pfadplanung
 
 Backend für topologische Pfadplanung eines autonomen Roboters:
@@ -61,6 +63,7 @@ Aktuell nutzt es eine feste Map, die in `src/graph_provider.cpp` und `src/path_p
 ## Nützliche ROS 2 Befehle für dieses Projekt
 
 ### 1. Workspace bauen & sourcen
+
 ```bash
 colcon build --packages-select robotik_pfadplannung
 source install/setup.bash
@@ -84,21 +87,25 @@ ros2 run robotik_pfadplannung find_start_pose
 ### 3. Services aufrufen & testen
 
 #### Einen Pfad anfordern (Normalfall oder Umleitung):
+
 ```bash
 ros2 service call /get_path robotik_pfadplannung/srv/GetPath "{start_node_name: 'Raum_1', target_node_name: 'Raum_2'}"
 ```
 
 #### Eine Tür schließen (Umweg erzwingen):
+
 ```bash
 ros2 service call /set_door_state robotik_pfadplannung/srv/SetDoorState "{door_node_name: 'Flurtür_1', is_open: false}"
 ```
 
 #### Eine Tür wieder öffnen:
+
 ```bash
 ros2 service call /set_door_state robotik_pfadplannung/srv/SetDoorState "{door_node_name: 'Flurtür_1', is_open: true}"
 ```
 
 ### 4. System-Diagnose
+
 ```bash
 ros2 topic list
 ros2 topic echo /blocked_doors
